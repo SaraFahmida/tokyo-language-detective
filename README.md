@@ -42,3 +42,7 @@ The original `README.txt` contains **spoilers and solution hints**; play the cas
 - `style.css` and `special.css` – layout, styling, and special challenge interactions.
 
 The current version is a static educational project; progress is stored in browser memory for the active session.
+
+## Verification
+
+Both JavaScript files pass syntax checks, and all five case datasets pass reference-integrity checks. A full browser playthrough has not been re-tested in this environment.
