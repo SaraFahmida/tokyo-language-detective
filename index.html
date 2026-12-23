@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tokyo Language Detective: Mystery Files</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="special.css">
+</head>
+<body>
+  <section id="library" class="screen"><main class="shell">
+    <p class="eyebrow">TOKYO LANGUAGE DETECTIVE</p><h1>Mystery Files</h1>
+    <p class="lead">Solve original mysteries while learning practical Japanese.</p>
+    <label class="difficulty">Difficulty <select id="difficulty"><option value="explorer">Explorer · 20 minutes</option><option value="detective" selected>Detective · 15 minutes</option><option value="master">Master · 10 minutes</option></select></label>
+    <div id="caseGrid" class="case-grid"></div>
+  </main></section>
+
+  <section id="game" class="hidden">
+    <header class="hud"><strong id="hudTitle"></strong><span>⏱ <b id="timer">15:00</b></span><span>🔎 <b id="clueCount">0</b></span></header>
+    <nav id="nav" class="tabs">
+      <button data-view="scene" class="active">Search</button><button data-view="interviews">Interviews</button><button data-view="timeline">Timeline</button><button data-view="special">Case Challenge</button><button data-view="puzzle">Puzzle</button><button data-view="notebook">Notebook</button><button id="accuseTab" data-view="accuse" class="danger hidden">Accuse</button>
+    </nav>
+    <main class="play-shell">
+      <section id="scene" class="view"><p class="eyebrow" id="sceneKicker"></p><h2 id="sceneTitle"></h2><p id="sceneIntro"></p><div id="objectGrid" class="object-grid"></div><article id="inspection" class="card hidden"><p class="eyebrow">INSPECTION</p><h3 id="objectTitle"></h3><p id="objectJp" class="jp"></p><p id="objectEn" class="translation hidden"></p><div class="actions"><button id="objectTranslate" class="secondary">Show English</button><button id="collect">Collect evidence</button></div></article></section>
+
+      <section id="interviews" class="view hidden"><p class="eyebrow">INTERROGATION</p><h2>Question the suspects</h2><p>Read each testimony and identify the important contradiction.</p><div id="suspectGrid" class="suspect-grid"></div><article id="testimony" class="card hidden"><h3 id="suspectName"></h3><p id="suspectJp" class="jp"></p><p id="suspectEn" class="translation hidden"></p><button id="suspectTranslate" class="secondary">Show English</button><div class="question"><h3 id="suspectQuestion"></h3><div id="answers"></div><p id="answerResult"></p></div></article></section>
+
+      <section id="timeline" class="view hidden"><p class="eyebrow">TIMELINE BOARD</p><h2 id="timelineTitle"></h2><p>Use the evidence to place each suspect correctly.</p><div id="timelineRows"></div><button id="checkTimeline">Check timeline</button><p id="timelineResult"></p></section>
+
+      <section id="special" class="view hidden"><p class="eyebrow">SIGNATURE CASE CHALLENGE</p><h2 id="specialTitle"></h2><p id="specialIntro"></p><article id="specialGame" class="card"></article><p id="specialResult"></p></section>
+
+      <section id="puzzle" class="view hidden"><p class="eyebrow">LOCKED FILE</p><h2 id="puzzleTitle"></h2><article class="card"><p id="puzzleIntro"></p><ol id="puzzleClues"></ol><input id="puzzleInput" maxlength="8" autocomplete="off"><button id="checkPuzzle">Submit answer</button><p id="puzzleResult"></p></article></section>
+
+      <section id="notebook" class="view hidden"><p class="eyebrow">DETECTIVE NOTEBOOK</p><h2>Collected evidence</h2><div id="evidence" class="evidence-grid"></div><article class="card"><h3>Final deduction requirements</h3><ul id="requirements"></ul></article></section>
+
+      <section id="accuse" class="view hidden"><p class="eyebrow">FINAL DEDUCTION</p><h2>Solve the case</h2><article class="card"><label>Culprit<select id="culprit"></select></label><label>Decisive evidence<select id="proof"></select></label><button id="submitAccusation" class="danger">Present deduction</button><p id="accuseResult"></p></article></section>
+    </main>
+  </section>
+
+  <section id="ending" class="screen hidden"><main class="shell"><article class="ending card"><div id="endingIcon" class="ending-icon"></div><p id="endingLabel" class="eyebrow"></p><h1 id="endingTitle"></h1><p id="endingText"></p><div class="rank"><small>DETECTIVE RANK</small><strong id="rank"></strong></div><div class="stats"><span>Time <b id="finalTime"></b></span><span>Evidence <b id="finalEvidence"></b></span><span>Mistakes <b id="finalMistakes"></b></span></div><div id="breakdown" class="breakdown"></div></article><article class="card"><p class="eyebrow">CASE LANGUAGE FILE</p><h2>Kanji and vocabulary</h2><div class="table-wrap"><table><thead><tr><th>Word</th><th>Reading</th><th>Romaji</th><th>English</th></tr></thead><tbody id="vocab"></tbody></table></div><div class="actions"><button id="replay">Replay case</button><button id="backLibrary" class="secondary">Case library</button></div></article></main></section>
+  <script src="cases.js"></script><script src="script.js"></script>
+</body>
+</html>

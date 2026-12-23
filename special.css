@@ -1,0 +1,60 @@
+.token-bank {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 18px 0;
+}
+
+.token-bank button {
+  min-width: 58px;
+  font-size: 1.2rem;
+}
+
+.sequence-display {
+  min-height: 58px;
+  padding: 14px;
+  border: 1px dashed var(--gold);
+  border-radius: 9px;
+  font-size: 1.5rem;
+  letter-spacing: 8px;
+}
+
+.challenge-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+@media (max-width: 600px) {
+  .challenge-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.seat-map {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  max-width: 520px;
+  margin: 18px 0;
+}
+
+.seat-map button {
+  color: white;
+  background: #263651;
+  border: 1px solid var(--line);
+}
+
+.seat-map .selected-seat {
+  color: #111;
+  background: var(--gold);
+}
+
+.teacher-desk {
+  grid-column: 1 / -1;
+  padding: 14px;
+  color: var(--gold);
+  text-align: center;
+  border: 2px solid var(--gold);
+  border-radius: 8px;
+}
