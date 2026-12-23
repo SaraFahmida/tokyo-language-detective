@@ -1,5 +1,7 @@
 # Tokyo Language Detective: Mystery Files
 
+**[Open the live demo](https://tokyo-language-detective-shara.convivialfoxglove2.chatgpt.site)** — Play all five mysteries without an API key.
+
 An interactive, browser-based mystery game for intermediate Japanese learners (approximately JLPT N3–N2). Learners investigate fictional mysteries by reading Japanese clues, identifying contradictions, reconstructing timelines, and solving language-based puzzles.
 
 ## Features
